@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily Habit Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <h1>🌱 Daily Habit Tracker</h1>
+    
+    <!-- Add Habit -->
+    <form id="habit-form">
+      <input type="text" id="habit-input" placeholder="Enter a new habit..." required>
+      <button type="submit">Add Habit</button>
+    </form>
+
+    <!-- Habit List -->
+    <div id="habit-list"></div>
+
+    <!-- Progress -->
+    <h2>📊 Progress</h2>
+    <canvas id="progressChart"></canvas>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
